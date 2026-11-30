@@ -159,7 +159,7 @@
             </li>
             <li class="tile">
               <h3>Programme and project managers</h3>
-              <p>Track milestones against plan, see what slipped, and break the work into tasks with owners.</p>
+              <p>Track milestones against plan, break the work into tasks with owners, and keep a log of issues, risks, change requests and lessons.</p>
             </li>
             <li class="tile">
               <h3>Leadership teams</h3>
@@ -167,7 +167,7 @@
             </li>
             <li class="tile">
               <h3>Site and field teams</h3>
-              <p>Update projects, budgets and tasks on Windows or Android without a signal, and sync later.</p>
+              <p>Update projects, budgets, tasks and the project log on Windows or Android without a signal, and sync later.</p>
             </li>
             <li class="tile">
               <h3>Consultancies with several clients</h3>
@@ -205,6 +205,10 @@
                 <span class="tour__title">Tasks</span>
                 <span class="tour__text">Owners, due dates and status for the work inside each project.</span>
               </button>
+              <button type="button" class="tour__tab" role="tab" id="tab-log" aria-controls="panel-log" aria-selected="false" tabindex="-1">
+                <span class="tour__title">Project log</span>
+                <span class="tour__text">Issues, risks, change requests and lessons for every project, filtered by quarter of your financial year.</span>
+              </button>
             </div>
             <div class="tour__panels">
               <figure class="frame tour__panel" role="tabpanel" id="panel-dashboard" aria-labelledby="tab-dashboard">
@@ -221,6 +225,9 @@
               </figure>
               <figure class="frame tour__panel" role="tabpanel" id="panel-tasks" aria-labelledby="tab-tasks" hidden>
                 <img src="images/product-tasks.webp" width="1600" height="1028" loading="lazy" alt="Task list for a project with assignees, due dates and statuses of to do, in progress and done." />
+              </figure>
+              <figure class="frame tour__panel" role="tabpanel" id="panel-log" aria-labelledby="tab-log" hidden>
+                <img src="images/product-log.webp" width="1600" height="1440" loading="lazy" alt="Workspace project log with open issues, risks, pending change requests and lessons across two projects, filtered by type and by financial-year quarter." />
               </figure>
             </div>
           </div>
@@ -258,13 +265,13 @@
           <ul class="cards cards--3">
             <li class="card">
               <h3>In your browser</h3>
-              <p>The full product: dashboards, financial report, timelines, tasks, team and billing. Nothing to install.</p>
+              <p>The full product: dashboards, financial report, timelines, tasks, the project log, team and billing. Nothing to install.</p>
               <p class="card__meta">Any current browser on Windows, macOS, Linux, iPhone or Android.</p>
               <a class="button" data-link="app" href="#get">Open the web app</a>
             </li>
             <li class="card">
               <h3>Windows</h3>
-              <p>Projects, budgets, milestones and tasks, offline and in sync. Data on the computer is encrypted.</p>
+              <p>Projects, budgets, milestones, tasks and the project log, offline and in sync. Data on the computer is encrypted.</p>
               <p class="card__note" data-show-if-unsigned hidden>
                 Until the app is signed, Windows may show "Windows protected your PC". Choose More info, then Run anyway.
               </p>
@@ -273,7 +280,7 @@
             </li>
             <li class="card">
               <h3>Android</h3>
-              <p>The same offline projects, budgets, milestones and tasks on your phone, protected by the Android Keystore.</p>
+              <p>The same offline projects, budgets, milestones, tasks and project log on your phone, protected by the Android Keystore.</p>
               <p class="card__note">The first time, Android asks you to allow installs from your browser or Files app.</p>
               <p class="card__meta">Android 7.0 or later, phones and tablets. Install the APK file you download.</p>
               <a class="button" data-link="android" href="#get">Download for Android</a>
@@ -361,6 +368,22 @@
               <p>
                 They are saved on the device and sent as soon as it is back online. If someone else changed the same item in
                 the meantime, their version is kept and the app tells you which change was not saved.
+              </p>
+            </details>
+            <details>
+              <summary>Can we use our own financial year?</summary>
+              <p>
+                Yes. Each workspace runs on either an April to March or a January to December financial year. Quarters on the
+                project log and in the apps follow that choice, and so do the budget, spending and reporting periods in the
+                interactive dashboard.
+              </p>
+            </details>
+            <details>
+              <summary>Which report formats are available?</summary>
+              <p>
+                The interactive dashboard produces monthly, quarterly and annual reports to senior management, and also a PRINCE2
+                Highlight Report and a PMI Project Status Report. Each is filled from the data already entered, including the
+                project log, and can be saved as Word or PDF. You can see them in the demo.
               </p>
             </details>
             <details>

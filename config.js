@@ -11,6 +11,8 @@ window.PV_SITE = {
   //   https://github.com/<your-account>/<this-repository>/releases/latest/download/ProjectVisio-Android.apk
   windowsDownload: "downloads/ProjectVisio-Windows.exe",
   androidDownload: "downloads/ProjectVisio-Android.apk",
+  // ProjectVisio Offline, the standalone edition (bought on the web app at /offline).
+  offlineDownload: "downloads/ProjectVisio-Offline-Windows.exe",
 
   // Set to true once the Windows app is code-signed; until then the page explains the warning.
   windowsSigned: false,

@@ -967,3 +967,6 @@ img {
   border-top: 0;
   padding-top: 1.5rem;
 }
+
+/* A second heading inside a section (ProjectVisio Offline under "Works where your team works"). */
+.section__head--sub { margin-top: 4.5rem; }

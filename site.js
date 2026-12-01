@@ -10,6 +10,9 @@
     login: app ? app + "/login" : "",
     windows: c.windowsDownload,
     android: c.androidDownload,
+    offlineWindows: c.offlineDownload,
+    offlineBuy: app ? app + "/offline" : "",
+    offlineActivate: app ? app + "/offline/activate" : "",
     contact: c.contactEmail ? "mailto:" + c.contactEmail : "",
     privacy: app && c.privacyPath ? app + c.privacyPath : "",
     terms: app && c.termsPath ? app + c.termsPath : "",
@@ -21,7 +24,7 @@
     var url = urls[key];
     if (url) {
       a.href = url;
-      if (key === "windows" || key === "android") a.setAttribute("download", "");
+      if (key === "windows" || key === "android" || key === "offlineWindows") a.setAttribute("download", "");
       return;
     }
     if (hideWhenMissing[key] || a.closest(".masthead") || a.closest(".footer")) {

@@ -13,6 +13,7 @@
     offlineWindows: c.offlineDownload,
     offlineBuy: app ? app + "/offline" : "",
     offlineActivate: app ? app + "/offline/activate" : "",
+    customDashboard: app ? app + "/custom-dashboard?source=website" : "",
     contact: c.contactEmail ? "mailto:" + c.contactEmail : "",
     privacy: app && c.privacyPath ? app + c.privacyPath : "",
     terms: app && c.termsPath ? app + c.termsPath : "",

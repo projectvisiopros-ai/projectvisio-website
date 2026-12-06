@@ -137,8 +137,9 @@
               <li><b>Progress against plan.</b> Actual against planned percentage complete, with schedule and cost performance indices that show whether delivery is keeping pace with spending.</li>
               <li><b>Timelines and milestones.</b> A timeline of every project with a marker for today, milestones due and overdue, and the number completed on time.</li>
               <li><b>Budget and spending.</b> Approved budget, spending to date, quarterly projections against actual spending, and the remaining balance, across your chosen financial year.</li>
+              <li><b>Construction, ICT and consultancy contracts.</b> Contract sums, variations, certificates, retention, bonds and completion for works; go-live, testing, data protection and adoption for ICT. Figures that follow from others are worked out for you, and warnings based on published thresholds show what needs action.</li>
               <li><b>Risks, issues and decisions.</b> One register showing severity, mitigation and the decisions required from executives, so nothing that needs attention stays hidden.</li>
-              <li><b>Reports in one click.</b> Monthly, quarterly and annual reports to senior management, or PRINCE2 Highlight and PMI Project Status reports, ready as Word or PDF.</li>
+              <li><b>Reports in one click.</b> Monthly, quarterly and annual reports to senior management, or PRINCE2 Highlight and PMI Project Status reports, ready as Word or PDF. Or design your own: choose the sections, put them in your order and keep the structure for every reporting period.</li>
             </ul>
           </div>
         </div>
@@ -195,6 +196,10 @@
                 <span class="tour__title">Health and budget by division</span>
                 <span class="tour__text">See how many projects are on track, and where each division's money has gone.</span>
               </button>
+              <button type="button" class="tour__tab" role="tab" id="tab-types" aria-controls="panel-types" aria-selected="false" tabindex="-1">
+                <span class="tour__title">Construction, ICT and consultancy</span>
+                <span class="tour__text">Contract sums, retention, go-live and adoption, with warnings that need action and a filter by type.</span>
+              </button>
               <button type="button" class="tour__tab" role="tab" id="tab-financial" aria-controls="panel-financial" aria-selected="false" tabindex="-1">
                 <span class="tour__title">Financial report</span>
                 <span class="tour__text">Budget, spend and earned value with a cost performance index, filtered by over or under plan.</span>
@@ -211,6 +216,10 @@
                 <span class="tour__title">Project log</span>
                 <span class="tour__text">Issues, risks, change requests and lessons for every project, filtered by quarter of your financial year.</span>
               </button>
+              <button type="button" class="tour__tab" role="tab" id="tab-designer" aria-controls="panel-designer" aria-selected="false" tabindex="-1">
+                <span class="tour__title">Your own reports</span>
+                <span class="tour__text">Choose, rename and reorder the sections; every figure is filled from the dashboard.</span>
+              </button>
             </div>
             <div class="tour__panels">
               <figure class="frame tour__panel" role="tabpanel" id="panel-dashboard" aria-labelledby="tab-dashboard">
@@ -218,6 +227,9 @@
               </figure>
               <figure class="frame tour__panel" role="tabpanel" id="panel-portfolio" aria-labelledby="tab-portfolio" hidden>
                 <img src="images/product-portfolio.webp" width="1600" height="910" loading="lazy" alt="Projects by status, budget and spend by division, and recently updated projects with progress." />
+              </figure>
+              <figure class="frame tour__panel" role="tabpanel" id="panel-types" aria-labelledby="tab-types" hidden>
+                <img src="images/product-types.webp" width="1220" height="1177" loading="lazy" alt="Portfolio dashboard filtered by project type, with contract and delivery warnings marked act now or watch, and totals for construction and ICT projects." />
               </figure>
               <figure class="frame tour__panel" role="tabpanel" id="panel-financial" aria-labelledby="tab-financial" hidden>
                 <img src="images/product-financial.webp" width="1600" height="1048" loading="lazy" alt="Financial report with a division breakdown and spend against progress for each project, including cost performance index." />
@@ -230,6 +242,9 @@
               </figure>
               <figure class="frame tour__panel" role="tabpanel" id="panel-log" aria-labelledby="tab-log" hidden>
                 <img src="images/product-log.webp" width="1600" height="1440" loading="lazy" alt="Workspace project log with open issues, risks, pending change requests and lessons across two projects, filtered by type and by financial-year quarter." />
+              </figure>
+              <figure class="frame tour__panel" role="tabpanel" id="panel-designer" aria-labelledby="tab-designer" hidden>
+                <img src="images/product-report-designer.webp" width="1220" height="1543" loading="lazy" alt="Report designer with a report name, a choice of projects, and numbered sections that can be renamed, moved up or down, or removed." />
               </figure>
             </div>
           </div>
@@ -274,7 +289,7 @@
             </li>
             <li class="card">
               <h3>Windows</h3>
-              <p>Projects, budgets, milestones, tasks and the project log, offline and in sync. Data on the computer is encrypted.</p>
+              <p>Projects, budgets, milestones, tasks, the project log and construction and ICT contract details, offline and in sync. Data on the computer is encrypted.</p>
               <p class="card__note" data-show-if-unsigned hidden>
                 Until the app is signed, Windows may show "Windows protected your PC". Choose More info, then Run anyway.
               </p>
@@ -314,7 +329,7 @@
             </li>
             <li class="card">
               <h3>2. Download</h3>
-              <p>Projects, budgets, milestones, tasks and the project log, saved as .pvx portfolio files.</p>
+              <p>Projects, budgets, milestones, tasks, the project log and contract details with their warnings, saved as .pvx portfolio files.</p>
               <p class="card__meta">Windows 10 or 11, 64-bit. Runs without installation.</p>
               <a class="button" data-link="offlineWindows" href="#offline">Download ProjectVisio Offline</a>
             </li>

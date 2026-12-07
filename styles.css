@@ -507,6 +507,11 @@ img {
 .card .button {
   align-self: flex-start;
 }
+.card .card__link {
+  align-self: flex-start;
+  font-weight: 600;
+  color: var(--blue-dark);
+}
 .card__note {
   font-size: 0.85rem;
 }

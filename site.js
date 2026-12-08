@@ -14,6 +14,7 @@
     offlineBuy: app ? app + "/offline" : "",
     offlineTrial: app ? app + "/offline/trial" : "",
     offlineActivate: app ? app + "/offline/activate" : "",
+    offlineRenew: app ? app + "/offline/renew" : "",
     customDashboard: app ? app + "/custom-dashboard?source=website" : "",
     contact: c.contactEmail ? "mailto:" + c.contactEmail : "",
     privacy: app && c.privacyPath ? app + c.privacyPath : "",

@@ -975,3 +975,12 @@ img {
 
 /* A second heading inside a section (ProjectVisio Offline under "Works where your team works"). */
 .section__head--sub { margin-top: 4.5rem; }
+
+/* A field people never see; form robots fill it in, and those requests are dropped. */
+.form__trap {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}

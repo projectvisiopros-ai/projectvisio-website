@@ -48,8 +48,8 @@
           <form class="card form" id="request-form" aria-labelledby="request-title" novalidate>
             <h2 id="request-title">Request access</h2>
             <p>
-              Fill in your details and select the button. Your email app opens with a message to the ProjectVisio team, ready
-              to send. We reply with your personal access code.
+              Fill in your details and send the request. We email you a personal access code for your organisation, usually
+              within one working day.
             </p>
             <div class="form__row">
               <label for="r-name">Full name</label>
@@ -75,17 +75,22 @@
               <label for="r-notes">What would you like to see? <span class="optional">(optional)</span></label>
               <textarea id="r-notes" name="notes" rows="3"></textarea>
             </div>
+            <div class="form__trap" aria-hidden="true">
+              <label for="r-website">Leave this empty</label>
+              <input id="r-website" name="website" type="text" tabindex="-1" autocomplete="off" />
+            </div>
             <p class="form__error" id="request-error" role="alert" hidden></p>
-            <button class="button" type="submit" id="request-submit">Email my request</button>
+            <p class="form__status" id="request-status" role="status"></p>
+            <button class="button" type="submit" id="request-submit">Send my request</button>
             <p class="form__hint" id="request-fallback" hidden></p>
           </form>
 
           <form class="card form" id="open" aria-labelledby="open-title" novalidate>
             <h2 id="open-title">Open the demo</h2>
-            <p>Enter the access code from our email. The demo then opens in this browser window.</p>
+            <p>Enter your personal access code from our email. The demo then opens in this browser window.</p>
             <div class="form__row">
               <label for="code">Access code</label>
-              <input id="code" type="text" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="PV-XXXXX-XXXXX-XXXXX-XXXXX" required />
+              <input id="code" type="text" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="PVD-XXXX-XXXX-XXXX" required />
             </div>
             <p class="form__error" id="open-error" role="alert" hidden></p>
             <p class="form__status" id="open-status" role="status"></p>

@@ -18,8 +18,11 @@
     contact: c.contactEmail ? "mailto:" + c.contactEmail : "",
     privacy: app && c.privacyPath ? app + c.privacyPath : "",
     terms: app && c.termsPath ? app + c.termsPath : "",
+    licence: app ? app + "/licence" : "",
+    dataProcessing: app ? app + "/data-processing" : "",
+    support: app ? app + "/support" : "",
   };
-  var hideWhenMissing = { contact: true, privacy: true, terms: true, login: true };
+  var hideWhenMissing = { contact: true, privacy: true, terms: true, licence: true, dataProcessing: true, support: true, login: true };
 
   document.querySelectorAll("[data-link]").forEach(function (a) {
     var key = a.getAttribute("data-link");
